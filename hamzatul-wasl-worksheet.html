@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ورقة عمل خطة الجوكر: همزة الوصل</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E5B55'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Reem+Kufi:wght@600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.5"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#F6F8F7', ink: '#16302D', mushaf: '#0E5B55', mushafdark: '#0A4440',
+            ochre: '#8A5A12', ochrewash: '#FBF5EA', rule: '#D3DDDA', muted: '#425451', wash: '#E4EEEB',
+          },
+          fontFamily: {
+            sans: ['"IBM Plex Sans Arabic"', 'system-ui', 'sans-serif'],
+            kufi: ['"Reem Kufi"', 'sans-serif'],
+            quran: ['"Amiri"', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :focus-visible { outline: 3px solid #8A5A12; outline-offset: 3px; }
+    html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    .q {
+      font-family: "Amiri", serif;
+      font-size: 1.3em;
+      line-height: 1.85;
+      font-weight: 700;
+      color: #0A4440;
+      padding: 0 0.12em;
+    }
+    .en {
+      unicode-bidi: isolate;
+      font-weight: 600;
+    }
+    @media print {
+      body { background: #FFF !important; color: #000 !important; }
+      .no-print { display: none !important; }
+      section.step { break-inside: avoid; box-shadow: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-paper text-ink font-sans text-base sm:text-lg leading-relaxed antialiased">
+  <a href="#steps" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:right-3 focus:z-50 focus:bg-mushafdark focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:font-semibold">
+    انتقل إلى خطوات الورقة
+  </a>
+
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 pt-8 pb-20">
+    <header class="mb-8 pb-6 border-b border-rule">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+        <p class="text-sm font-bold text-ochre">ورقة عمل خطة الجوكر بالخطوات العشر · مبادرة صناعة النخبة</p>
+        <button type="button" onclick="window.print()" class="no-print px-3.5 py-1.5 text-sm font-semibold text-mushafdark bg-white border border-rule rounded-lg hover:bg-wash">
+          طباعة الورقة
+        </button>
+      </div>
+
+      <h1 class="font-kufi text-3xl sm:text-4xl font-bold text-mushafdark leading-snug">
+        همزة الوصل (<span class="q text-3xl">ٱ</span>)
+        <bdi class="en block sm:inline sm:mr-2 text-lg sm:text-xl font-sans text-muted font-semibold" lang="en" dir="ltr">(Connecting Hamzah)</bdi>
+      </h1>
+
+      <dl class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3 bg-white border border-rule rounded-xl p-4 text-sm sm:text-base">
+        <div>
+          <dt class="font-bold text-mushafdark">الطالب المستهدف</dt>
+          <dd class="text-muted">يافع ناطق بالإنجليزية (10–13 سنة)، يقرأ المصحف ويحفظ الفاتحة وقصار السور، يميل للألغاز والتحديات ويملّ الشرح الطويل.</dd>
+        </div>
+        <div>
+          <dt class="font-bold text-mushafdark">المرجع العلمي والسياق</dt>
+          <dd class="text-muted">كتاب <bdi class="en" lang="en" dir="ltr">Tajweed On The Run</bdi> (ص19–22) · حصة فردية عن بُعد.</dd>
+        </div>
+        <div class="sm:col-span-2 pt-2 border-t border-rule">
+          <dt class="font-bold text-mushafdark">الأهداف العملية</dt>
+          <dd class="text-ink mt-1">
+            <ol class="list-decimal list-inside space-y-1">
+              <li>تخطّي همزة الوصل وما قبلها من حروف المد وما بعدها من اللام العارية في وسط التلاوة إلى «الضفة الآمنة» (<bdi class="en" lang="en" dir="ltr">The safe side</bdi>)، مع تفخيم الراء الواقعة بعدها.</li>
+              <li>تحديد حركة البدء بهمزة الوصل بالمفتاحين البصريين: الفتحة (<span class="q text-lg">ءَ</span>) إن تلتها لام، أو قاعدة الحرف الثالث (<span class="q text-lg">ءُ</span> للضمة، و<span class="q text-lg">ءِ</span> للفتحة والكسرة).</li>
+              <li>مطابقة كل ما اكتشفه الطالب على صفحات الدرس في كتابه المرجعي.</li>
+            </ol>
+          </dd>
+        </div>
+      </dl>
+
+      <div class="mt-4 bg-wash/75 border-r-4 border-mushaf rounded-l-xl p-4">
+        <h2 class="text-base font-bold text-mushafdark mb-1">الفكرة التعليمية (<bdi class="en" lang="en" dir="ltr">How to</bdi>): «الحرف المتخفّي والجسر المؤقت» (<bdi class="en" lang="en" dir="ltr">The Invisible Bridge</bdi>)</h2>
+        <p class="text-sm sm:text-base text-ink">
+          بدلاً من تعريف همزة الوصل نظرياً أو سرد أبواب النحو، يضع المعلم عين الطالب مباشرةً على علامة الصاد الصغيرة فوق الألف (<span class="q text-lg">ٱ</span>) في كلمةٍ يقرؤها كل يوم (<span class="q text-lg">بِرَبِّ ٱلۡفَلَقِ</span>)، فيُفاجأ بأنه لم ينطق ذلك الحرف قط! ومن هنا تتحول الحصة إلى مهمّتين بصريتين: إتقان «القفز إلى الضفة الآمنة» في وسط القراءة، ثم فكّ شفرة إيقاظ هذا الحرف عند الابتداء بمفتاحين سريعين (مفتاح اللام، ثم مفتاح الحرف الثالث).
+        </p>
+        <p class="mt-2 text-xs sm:text-sm text-muted">
+          <strong class="text-ink">ضوابط قبل الحصة:</strong> الدعاء للطالب باسمه · بلا مصحف ملون · بلا كتابة للقرآن بحروف لاتينية · المحفزات البصرية قبل المسميات النحوية · التصحيح المتدفق.
+        </p>
+      </div>
+    </header>
+
+    <nav aria-label="التنقل السريع بين الخطوات العشر" class="no-print mb-8 bg-white border border-rule rounded-xl p-4">
+      <h2 class="text-sm font-bold text-muted mb-2.5">الخطوات العشر لخطة الجوكر</h2>
+      <ol class="grid grid-cols-2 sm:grid-cols-5 gap-2 text-sm">
+        <li><a href="#s1" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">1. المثير</a></li>
+        <li><a href="#s2" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">2. التفسير</a></li>
+        <li><a href="#s3" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">3. الربط بالمحفوظ</a></li>
+        <li><a href="#s4" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">4. الوصل والبدء</a></li>
+        <li><a href="#s5" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">5. الضفة الآمنة</a></li>
+        <li><a href="#s6" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">6. ضبط الأداء</a></li>
+        <li><a href="#s7" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">7. التطبيق</a></li>
+        <li><a href="#s8" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">8. مفتاح اللام</a></li>
+        <li><a href="#s9" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">9. الحرف الثالث</a></li>
+        <li><a href="#s10" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">10. الفحص والكتاب</a></li>
+      </ol>
+    </nav>
+
+    <main id="steps" class="space-y-6">
+      <section id="s1" aria-labelledby="h1" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h1" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 1: عرض المثير</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">الاستثارة · <bdi class="en" lang="en" dir="ltr">Provocation</bdi></span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> إثارة الدهشة البصرية-السمعية من آية محفوظة ليلاحظ الطالب حرفاً مرسوماً لا يُنطق في الوسط، وفتح فجوة الفضول.</p>
+        <div class="space-y-2.5">
+          <p class="p-3 rounded-xl bg-paper border border-rule text-sm sm:text-base"><strong class="text-mushafdark">التنفيذ العملي:</strong> يعرض المعلم <span class="q">بِرَبِّ ٱلۡفَلَقِ</span> (الفلق: 1 / الكتاب ص19) برسمها العثماني، ثم يقرؤها متصلةً (<span class="q">بِرَبِّلْفَلَقِ</span>).</p>
+          <p><strong class="text-mushafdark">المعلم:</strong> انظر إلى الألف التي فوقها صادٌ صغيرة (<span class="q">ٱ</span>) في <span class="q">بِرَبِّ ٱلۡفَلَقِ</span> واسمع قراءتي: أين اختفى هذا الحرف؟</p>
+          <p class="pr-4 border-r-2 border-rule text-muted"><strong class="text-ink">الطالب:</strong> لم تنطقه أصلاً؛ قفزتَ من الباء إلى اللام مباشرة!</p>
+          <p><strong class="text-mushafdark">المعلم (فجوة الفضول):</strong> احتفظ بهذا السر إلى النصف الثاني من رحلتنا: لو وقفنا قبل هذا الحرف المتخفّي واضطررنا أن نبدأ به، كيف نعرف الحركة التي نوقظه بها؟</p>
+        </div>
+      </section>
+
+      <section id="s2" aria-labelledby="h2" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h2" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 2: تفسير المثير</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">الاكتشاف · التشبيه · الملكية</span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> تقريب وظيفة همزة الوصل بتشبيه حركي من عالم اليافع وتسمية المعنى قبل المصطلح العربي.</p>
+        <div class="space-y-2.5">
+          <p><strong class="text-mushafdark">المعلم:</strong> لو كنتَ تجري في سباقٍ وأمامك عتبةٌ صغيرة، ماذا تفعل بها وأنت مسرع: تتوقف عليها أم تقفز فوقها؟</p>
+          <p class="p-3 rounded-xl bg-paper border border-rule text-sm sm:text-base"><strong class="text-mushafdark">الجواب:</strong> أقفز فوقها بلا توقف.</p>
+          <p><strong class="text-mushafdark">المعلم (ملكية):</strong> اذكر موقفاً آخر من ألعابك أو يومك تحتاج فيه جسراً أو عتبةً فقط عند الانطلاق من الصفر، وتتجاوزها حين تكون منطلقاً بالفعل.</p>
+          <p class="p-3 rounded-xl bg-wash/60 border-r-4 border-mushaf text-sm sm:text-base"><strong class="text-mushafdark">المعلم (شرح — المعنى قبل الاسم):</strong> هذه العلامة (<span class="q">ٱ</span>) مثل ذلك الجسر: في وسط القراءة نتخطّاها (<bdi class="en" lang="en" dir="ltr">Skip it</bdi>)، ونسمّيها <strong>همزة الوصل</strong> (<bdi class="en" lang="en" dir="ltr">Connecting Hamzah</bdi>).</p>
+          <p><strong class="text-mushafdark">المعلم (ملخص مرحلي):</strong> في جملة واحدة، ماذا نفعل بـ <span class="q">ٱ</span> حين تأتي في وسط التلاوة؟</p>
+        </div>
+      </section>
+
+      <section id="s3" aria-labelledby="h3" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h3" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 3: ربط المثير بكلمة من المحفوظ</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">التعلم بالتجربة · <bdi class="en" lang="en" dir="ltr">Experiential</bdi></span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> تأكيد الملاحظة في آيات محفوظة أخرى قبل تفكيك الشروط.</p>
+        <div class="space-y-2.5">
+          <p><strong class="text-mushafdark">المعلم:</strong> اقرأ <span class="q">بِٱسۡمِ رَبِّكَ ٱلَّذِي</span> (العلق: 1 / الكتاب ص20) و<span class="q">مَنِ ٱتَّقَىٰ</span> متصلةً من حفظك، وتابع بعينك موضعي <span class="q">ٱ</span>. ماذا حدث لهما في صوتك؟</p>
+          <p class="p-3 rounded-xl bg-paper border border-rule text-sm sm:text-base"><strong class="text-mushafdark">الجواب:</strong> اختفتا كلتاهما، فوصل اللسان الباء بالسين، والكاف باللام المشددة.</p>
+        </div>
+      </section>
+
+      <section id="s4" aria-labelledby="h4" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h4" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 4: التمييز بين حالتي الوصل والابتداء</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">التباين · <bdi class="en" lang="en" dir="ltr">Contrast</bdi></span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> التمييز الحاسم بين الابتداء والوصل على الكلمة نفسها قبل الانتقال إلى المد واللام العارية.</p>
+        <div class="space-y-2.5">
+          <p class="p-3 rounded-xl bg-paper border border-rule text-sm sm:text-base"><strong class="text-mushafdark">التنفيذ العملي:</strong> يعرض المعلم <span class="q">ٱلۡفَلَقِ</span> وحدها ثم <span class="q">بِرَبِّ ٱلۡفَلَقِ</span> (ومعها <span class="q">فَٱضۡرِبۡ</span> ← <span class="q">فَضْرِبْ</span> من الكتاب ص19).</p>
+          <p><strong class="text-mushafdark">المعلم:</strong> قارن بين بدء القراءة بكلمة <span class="q">ٱلۡفَلَقِ</span> وحدها (<span class="q">أَلْفَلَقِ</span>) وبين قراءتها وسط <span class="q">بِرَبِّ ٱلۡفَلَقِ</span> (<span class="q">بِرَبِّلْفَلَقِ</span>): متى ظهرت <span class="q">ٱ</span> ومتى اختفت؟</p>
+          <div class="p-3.5 rounded-xl bg-ochrewash border-r-4 border-ochre text-sm sm:text-base space-y-1">
+            <p><strong class="text-ochre">تلميح (خطة ب):</strong> انظر إلى ما قبل <span class="q">ٱ</span> في الموضعين؛ أيهما جاء في أول الكلام وأيهما جاء في وسطه؟</p>
+            <p><strong class="text-mushafdark">الجواب:</strong> تظهر <span class="q">ٱ</span> عند الابتداء بها، وتختفي تماماً في وسط الكلام.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="s5" aria-labelledby="h5" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h5" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 5: اكتشاف الشرط في الوصل («الضفة الآمنة»)</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">التوقع والتباين</span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> اكتشاف القاعدة الكاملة للوصل (الكتاب ص19): تخطّي <span class="q text-base">ٱ</span> + أي حرف مدٍّ قبلها + أي لامٍ عارية بلا حركة (<span class="q text-base">لـ</span>).</p>
+        <div class="space-y-2.5">
+          <p><strong class="text-mushafdark">المعلم:</strong> في <span class="q">فَلَا ٱقۡتَحَمَ</span> (البلد: 11)، جاء قبل <span class="q">ٱ</span> حرف مد (<span class="q">ا</span>). حين تقفز من اللام المفتوحة إلى القاف (<span class="q">فَلَقْتَحَمَ</span>)، ماذا تخطّيتَ في طريقك؟</p>
+          <p class="p-3 rounded-xl bg-paper border border-rule text-sm sm:text-base"><strong class="text-mushafdark">الجواب:</strong> تخطّيتُ الألف المدية وهمزة الوصل معاً.</p>
+          <p><strong class="text-mushafdark">المعلم:</strong> انظر الآن إلى <span class="q">فِي ٱلصُّدُورِ</span> (الناس: 5): قبل <span class="q">ٱ</span> ياء مد، وبعدها لامٌ عارية بلا حركة (<span class="q">لـ</span>). على أي حرفٍ تهبط قفزتك الآمنة؟</p>
+          <div class="p-3.5 rounded-xl bg-ochrewash border-r-4 border-ochre text-sm sm:text-base space-y-1">
+            <p><strong class="text-ochre">تلميح (خطة ب):</strong> ابحث عن أول حرفٍ يحمل حركةً أو شدةً بعد الفاء المكسورة.</p>
+            <p><strong class="text-ochre">طريق آخر (خطة ج):</strong> في الكتاب نسمّي أول حرفٍ منطوقٍ «الضفة الآمنة» (<bdi class="en" lang="en" dir="ltr">The safe side</bdi>)؛ أي حرفٍ هو في <span class="q">فِي ٱلصُّدُورِ</span>؟</p>
+            <p><strong class="text-mushafdark">الجواب:</strong> الصاد المشددة (<span class="q">فِصُّدُورِ</span>)؛ نتخطّى المد وهمزة الوصل واللام العارية جميعاً.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="s6" aria-labelledby="h6" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h6" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 6: ضبط الأداء في الوصل والتطعيم ضد الأخطاء</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">النمذجة · <bdi class="en" lang="en" dir="ltr">Modeling</bdi></span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> تثبيت القفز السلس بالنمذجة والتحصين ضد مطّ حرف المد قبل <span class="q text-base">ٱ</span> وضد ترقيق الراء الواقعة بعدها.</p>
+        <div class="space-y-3">
+          <p class="p-3.5 rounded-xl bg-wash border-2 border-mushaf"><strong class="text-mushafdark">المعلم (نموذج):</strong> استمع وكرّر ثلاثاً ثم اقرأ وحدك: <span class="q">بِرَبِّ ٱلۡفَلَقِ</span>، <span class="q">فَلَا ٱقۡتَحَمَ</span>، <span class="q">فِي ٱلصُّدُورِ</span>، <span class="q">وَعَمِلُواْ ٱلصَّٰلِحَٰتِ</span> (العصر: 3).</p>
+          <div class="p-3.5 rounded-xl bg-paper border border-rule space-y-1">
+            <h3 class="font-bold text-mushafdark text-base">تطعيم 1: منع مطّ حرف المد السابق</h3>
+            <p><strong class="text-mushafdark">المعلم:</strong> في <span class="q">فِي ٱلصُّدُورِ</span> و<span class="q">وَعَمِلُواْ ٱلصَّٰلِحَٰتِ</span>، كم حركةً نمدُّ الياء والواو عند الوصل؟ ← <strong class="text-mushafdark">الجواب:</strong> صفراً؛ تسقطان تماماً وتبقى الكسرة أو الضمة قصيرةً قبل القفزة (<span class="q">فِصُّدُورِ</span>، <span class="q">وَعَمِلُصَّالِحَاتِ</span>).</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-paper border border-rule space-y-1.5">
+            <h3 class="font-bold text-mushafdark text-base">تطعيم 2: تفخيم الراء بعد همزة الوصل (الكتاب ص19)</h3>
+            <p><strong class="text-mushafdark">المعلم (شرح):</strong> قاعدة ذهبية: أي راءٍ تأتي بعد همزة الوصل تُقرأ <strong>مفخّمةً</strong> دائماً (<bdi class="en" lang="en" dir="ltr">Heavy Raa</bdi>).</p>
+            <p class="p-2.5 rounded-lg bg-wash border border-mushaf text-sm sm:text-base"><strong class="text-mushafdark">المعلم (نموذج):</strong> استمع وكرّر واقرأ <span class="q">إِلَى ٱلرُّشۡدِ</span>.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="s7" aria-labelledby="h7" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h7" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 7: التطبيق من محفوظ الطالب</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">الاختيار وفحص الأداء</span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> تدريب العين واللسان على القفز إلى الضفة الآمنة داخل سور يختارها الطالب من حفظه.</p>
+        <div class="space-y-2.5">
+          <p><strong class="text-mushafdark">المعلم:</strong> اختر سورتين قصيرتين تحفظهما (الناس أو العصر أو الضحى أو الهمزة أو العلق) واقرأ ثلاث مواضع فيها <span class="q">ٱ</span> متصلةً بلا توقف.</p>
+          <p class="p-3 rounded-xl bg-ochrewash border-r-4 border-ochre text-sm sm:text-base"><strong class="text-ochre">تلميح (خطة ب):</strong> جرّب <span class="q">فِي ٱلۡحُطَمَةِ</span> (104:4)، <span class="q">عَلَى ٱلۡأَفۡـِٔدَةِ</span> (104:7)، <span class="q">وَأَمَّا ٱلسَّآئِلَ</span> (93:10).</p>
+          <p><strong class="text-mushafdark">المعلم:</strong> في أي موضعٍ شعرتَ أن القفزة إلى الضفة الآمنة كانت أسرع وأسلس؟</p>
+        </div>
+      </section>
+
+      <section id="s8" aria-labelledby="h8" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h8" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 8: المفتاح الأول عند الابتداء (بعدها لام)</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">التباين والنمذجة</span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> الانتقال إلى حالة الابتداء واكتشاف القاعدة البصرية الأولى (الكتاب ص21): إذا تلت <span class="q text-base">ٱ</span> لامٌ تُقرأ بالفتحة (<span class="q text-base">ءَ</span>).</p>
+        <div class="space-y-2.5">
+          <p class="p-3 rounded-xl bg-paper border border-rule text-sm sm:text-base"><strong class="text-mushafdark">التنفيذ العملي:</strong> يعرض المعلم <span class="q">ٱلۡقَمَرُ</span> ← <span class="q">أَلْقَمَرُ</span>، <span class="q">ٱلشَّمۡسُ</span> ← <span class="q">أَشَّمْسُ</span>، <span class="q">ٱلرَّحۡمَٰنُ</span>، <span class="q">ٱلنَّجۡمُ</span>.</p>
+          <p><strong class="text-mushafdark">المعلم:</strong> عدنا إلى لغزنا الأول! لو بدأنا بهذه الكلمات الأربع، ما الحرف المشترك بعد <span class="q">ٱ</span> مباشرةً، وبأي حركةٍ نطقنا <span class="q">ٱ</span>؟</p>
+          <div class="p-3.5 rounded-xl bg-ochrewash border-r-4 border-ochre text-sm sm:text-base space-y-1">
+            <p><strong class="text-ochre">تلميح (خطة ب):</strong> انظر إلى الحرف الثاني في الكلمات الأربع، ثم اسمع صوت <span class="q">ٱ</span> في <span class="q">أَلْقَمَرُ</span> و<span class="q">أَشَّمْسُ</span>.</p>
+            <p><strong class="text-mushafdark">الجواب:</strong> الحرف التالي لامٌ (<span class="q">ل</span>)، فنبدأ بـ <span class="q">ٱ</span> <strong>مفتوحةً دائماً (<span class="q">ءَ</span>)</strong> — مع تخطّي اللام العارية في <span class="q">ٱلشَّمۡسُ</span> (<span class="q">أَشَّمْسُ</span>).</p>
+          </div>
+          <p class="p-3.5 rounded-xl bg-wash border-2 border-mushaf"><strong class="text-mushafdark">المعلم (نموذج):</strong> استمع وكرّر واقرأ بدءاً: <span class="q">ٱلۡقُرۡءَانَ</span>، <span class="q">ٱلۡبَيَانَ</span>، <span class="q">ٱلسَّمَآءُ</span>، <span class="q">ٱلَّذِى</span>.</p>
+          <p><strong class="text-mushafdark">المعلم (ملخص مرحلي):</strong> ما المفتاح الأول لإيقاظ <span class="q">ٱ</span> عند الابتداء؟</p>
+        </div>
+      </section>
+
+      <section id="s9" aria-labelledby="h9" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h9" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 9: المفتاح الثاني (قاعدة الحرف الثالث — إغلاق فجوة الفضول)</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">التوقع · التباين · النمذجة</span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> إغلاق لغز الخطوة 1 باكتشاف قاعدة الحرف الثالث حين لا يلي <span class="q text-base">ٱ</span> لام (الكتاب ص21)، بلا مصطلحات نحوية.</p>
+        <div class="space-y-3">
+          <p class="p-3 rounded-xl bg-paper border border-rule text-sm sm:text-base"><strong class="text-mushafdark">التنفيذ العملي:</strong> يدرّب المعلم الطالب على عدّ الحروف الثلاثة (<span class="q">1: ٱ</span>، <span class="q">2: الساكن</span>، <span class="q">3: الحرف المفتاح</span>) على ثلاث كلمات متتابعة:</p>
+
+          <ul class="space-y-2.5">
+            <li class="p-3.5 rounded-xl bg-paper border border-rule">
+              <p><strong class="text-mushafdark">1. الثالث مفتوح — <span class="q">ٱقۡرَأۡ</span> (العلق: 1):</strong> ليس بعد <span class="q">ٱ</span> لام، والحرف الثالث (<span class="q">رَ</span>) مفتوح. اسمعني أقرؤها (<span class="q">إِقْرَأْ</span>): بأي حركةٍ بدأتُ؟ ← <strong class="text-mushafdark">الجواب:</strong> بالكسرة (<span class="q">ءِ</span>).</p>
+            </li>
+            <li class="p-3.5 rounded-xl bg-paper border border-rule">
+              <p><strong class="text-mushafdark">2. الثالث مكسور — <span class="q">ٱرۡجِعۡ</span> و<span class="q">ٱهۡدِنَا</span> (1:6):</strong> الحرف الثالث (<span class="q">جِ</span> / <span class="q">دِ</span>) مكسور؛ وبأي حركةٍ نبدأ <span class="q">ٱ</span>؟ ← <strong class="text-mushafdark">الجواب:</strong> بالكسرة (<span class="q">إِرْجِعْ</span> — مع <strong>تفخيم الراء</strong>! — و<span class="q">إِهْدِنَا</span>).</p>
+            </li>
+            <li class="p-3.5 rounded-xl bg-paper border border-rule">
+              <p><strong class="text-mushafdark">3. الثالث مضموم — <span class="q">ٱشۡدُدۡ</span> و<span class="q">ٱنظُرۡ</span>:</strong> الحرف الثالث (<span class="q">دُ</span> / <span class="q">ظُ</span>) مضموم؛ ماذا تتوقع لحركة <span class="q">ٱ</span> هذه المرة؟</p>
+              <p class="mt-1 text-sm text-muted"><strong class="text-ochre">تلميح:</strong> اسمع <span class="q">أُشْدُدْ</span> و<span class="q">أُنْظُرْ</span>؛ أتشبه حركة الثالث أم تختلف؟ ← <strong class="text-mushafdark">الجواب:</strong> تطابقها بالضمة (<span class="q">ءُ</span>).</p>
+            </li>
+          </ul>
+
+          <p class="p-3.5 rounded-xl bg-wash border-2 border-mushaf"><strong class="text-mushafdark">المعلم (نموذج):</strong> استمع وكرّر واقرأ بدءاً: <span class="q">ٱقۡرَأۡ</span>، <span class="q">ٱرۡجِعۡ</span> (براءٍ مفخّمة)، <span class="q">ٱشۡدُدۡ</span>، <span class="q">ٱدۡعُ</span>.</p>
+          <p><strong class="text-mushafdark">المعلم (تثبيت الشفرة):</strong> لخّص في جملة واحدة شفرة البدء بـ <span class="q">ٱ</span> إذا لم يأتِ بعدها لام.</p>
+          <p class="p-3 rounded-xl bg-paper border border-rule text-sm sm:text-base"><strong class="text-mushafdark">الجواب:</strong> ننظر إلى الحرف الثالث: إن كان مضموماً نبدأ بـ <span class="q">ءُ</span>، وإن كان مفتوحاً أو مكسوراً نبدأ بـ <span class="q">ءِ</span>.</p>
+        </div>
+      </section>
+
+      <section id="s10" aria-labelledby="h10" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h10" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 10: فحص الأداء، والعودة إلى الكتاب، والربط الإيماني</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">نقل المهارة والختام</span>
+        </div>
+        <div class="space-y-4">
+          <div class="space-y-2.5">
+            <h3 class="font-bold text-mushafdark">فحص الأداء (أمثلة جديدة من الكتاب ص20–21)</h3>
+            <p><strong class="text-mushafdark">اختبار الوصل (سلسلة قفزات):</strong> اقرأ <span class="q">يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ</span> متصلةً وحدّد مواضع القفز قبل القراءة ← تتخطى الألف والواوين مع همزات الوصل الثلاث إلى الضفة الآمنة.</p>
+            <p><strong class="text-mushafdark">اختبار الابتداء:</strong> سمِّ الحركة واذكر السبب بصوتٍ مسموعٍ قبل البدء بكل كلمة:</p>
+            <ol class="list-decimal list-inside space-y-1.5 bg-paper border border-rule rounded-xl p-3.5 text-sm sm:text-base">
+              <li><span class="q">ٱلۡجَآنَّ</span> ← بعدها لام، فنبدأ بـ <span class="q">ءَ</span> (<span class="q">أَلْجَآنَّ</span>).</li>
+              <li><span class="q">ٱصۡبِرۡ</span> ← ليس بعدها لام، والثالث (<span class="q">بِ</span>) مكسور، فنبدأ بـ <span class="q">ءِ</span> (<span class="q">إِصْبِرْ</span>).</li>
+              <li><span class="q">ٱرۡكُضۡ</span> ← ليس بعدها لام، والثالث (<span class="q">كُ</span>) مضموم، فنبدأ بـ <span class="q">ءُ</span> (<span class="q">أُرْكُضْ</span>) مع تفخيم الراء!</li>
+            </ol>
+            <p><strong class="text-mushafdark">المعلم (سؤال المسافة):</strong> اقرأ <span class="q">بِٱسۡمِ رَبِّكَ ٱلَّذِي</span> متصلةً ثم ابدأ بـ <span class="q">ٱقۡرَأۡ</span> و<span class="q">ٱهۡدِنَا</span>؛ ما الذي صار واضحاً لعينك الآن ولم تكن تنتبه إليه أول الحصة؟</p>
+            <div class="p-3.5 rounded-xl bg-mushafdark text-white text-sm sm:text-base">
+              <strong>معيار النجاح:</strong> يتخطّى الطالب <span class="font-quran text-xl font-bold px-1">ٱ</span> والمد السابق واللام العارية في الوصل بسلاسة، ويفخّم الراء بعدها، ويستخرج حركة البدء في الكلمات الجديدة بمفتاح اللام ومفتاح الحرف الثالث مع تعليل اختياره بصوتٍ مسموع.
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-rule space-y-1.5">
+            <h3 class="font-bold text-mushafdark">العودة إلى الكتاب (الخطوة 10 من الجوكر)</h3>
+            <p><strong class="text-mushafdark">المعلم:</strong> افتح كتاب <bdi class="en" lang="en" dir="ltr">Tajweed On The Run</bdi> على الصفحات 19 إلى 21، ودُلَّني على قاعدة الوصل (<bdi class="en" lang="en" dir="ltr">The safe side</bdi>)، ومفتاح اللام، وجدول الحرف الثالث التي اكتشفتها اليوم.</p>
+          </div>
+
+          <div class="pt-3 border-t border-rule space-y-1.5">
+            <h3 class="font-bold text-mushafdark">الربط الإيماني</h3>
+            <p><strong class="text-mushafdark">المعلم:</strong> همزة الوصل علامةٌ دقيقةٌ تحفظ انسياب كلام الله وحسن ابتدائه؛ حين تصبر على تعلّم أسرار حروف القرآن لتقرأه كما أُنزل، ماذا يدل ذلك عليه من مكانة الله وكلامه في قلبك؟</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="mt-10 pt-5 border-t border-rule text-sm text-muted flex flex-wrap items-center justify-between gap-2">
+      <p>إعداد: كمال ياسر · تكليف مبادرة صناعة النخبة</p>
+      <a href="#steps" class="no-print text-mushaf font-semibold underline underline-offset-4 hover:text-mushafdark">العودة إلى أعلى الخطوات</a>
+    </footer>
+  </div>
+</body>
+</html>

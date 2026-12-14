@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ورقة عمل خطة الجوكر: الوقف على آخر الكلم</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E5B55'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Reem+Kufi:wght@600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.5"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#F6F8F7', ink: '#16302D', mushaf: '#0E5B55', mushafdark: '#0A4440',
+            ochre: '#8A5A12', ochrewash: '#FBF5EA', rule: '#D3DDDA', muted: '#425451', wash: '#E4EEEB',
+          },
+          fontFamily: {
+            sans: ['"IBM Plex Sans Arabic"', 'system-ui', 'sans-serif'],
+            kufi: ['"Reem Kufi"', 'sans-serif'],
+            quran: ['"Amiri"', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :focus-visible { outline: 3px solid #8A5A12; outline-offset: 3px; }
+    html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    .q {
+      font-family: "Amiri", serif;
+      font-size: 1.3em;
+      line-height: 1.85;
+      font-weight: 700;
+      color: #0A4440;
+      padding: 0 0.12em;
+    }
+    .en {
+      unicode-bidi: isolate;
+      font-weight: 600;
+    }
+    @media print {
+      body { background: #FFF !important; color: #000 !important; }
+      .no-print { display: none !important; }
+      section.step { break-inside: avoid; box-shadow: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-paper text-ink font-sans text-base sm:text-lg leading-relaxed antialiased">
+  <a href="#steps" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:right-3 focus:z-50 focus:bg-mushafdark focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:font-semibold">
+    انتقل إلى خطوات الورقة
+  </a>
+
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 pt-8 pb-20">
+    <header class="mb-8 pb-6 border-b border-rule">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+        <p class="text-sm font-bold text-ochre">ورقة عمل خطة الجوكر بالخطوات العشر · مبادرة صناعة النخبة</p>
+        <button type="button" onclick="window.print()" class="no-print px-3.5 py-1.5 text-sm font-semibold text-mushafdark bg-white border border-rule rounded-lg hover:bg-wash">
+          طباعة الورقة
+        </button>
+      </div>
+
+      <h1 class="font-kufi text-3xl sm:text-4xl font-bold text-mushafdark leading-snug">
+        الوقف على آخر الكلم
+        <bdi class="en block sm:inline sm:mr-2 text-lg sm:text-xl font-sans text-muted font-semibold" lang="en" dir="ltr">(Stopping at the End of Words)</bdi>
+      </h1>
+
+      <dl class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3 bg-white border border-rule rounded-xl p-4 text-sm sm:text-base">
+        <div>
+          <dt class="font-bold text-mushafdark">الطالب المستهدف</dt>
+          <dd class="text-muted">يافع ناطق بالإنجليزية (10–13 سنة)، يقرأ المصحف ويحفظ الفاتحة وقصار السور، يميل للألغاز والتحديات ويملّ الشرح الطويل.</dd>
+        </div>
+        <div>
+          <dt class="font-bold text-mushafdark">المرجع العلمي والسياق</dt>
+          <dd class="text-muted">كتاب <bdi class="en" lang="en" dir="ltr">Tajweed On The Run</bdi> (ص3–5) · حصة فردية عن بُعد.</dd>
+        </div>
+        <div class="sm:col-span-2 pt-2 border-t border-rule">
+          <dt class="font-bold text-mushafdark">الأهداف العملية</dt>
+          <dd class="text-ink mt-1">
+            <ol class="list-decimal list-inside space-y-1">
+              <li>اكتشاف قاعدة السكون الأصلية عند الوقف وثبات حروف المد (<span class="q text-lg">ا - و - ي</span>) بلا تغيير.</li>
+              <li>تمييز الحالات الثلاث الخاصة وتطبيقها: تنوين الفتح (<span class="q text-lg">◌ً</span> ← <span class="q text-lg">◌َا</span>)، والتاء المربوطة (<span class="q text-lg">ة</span> ← <span class="q text-lg">هْ</span>)، وهاء الصلة (<span class="q text-lg">هُۥ / هِۦ</span> ← <span class="q text-lg">هْ</span>).</li>
+              <li>ربط كل ما اكتشفه الطالب بجدولَي الدرس في كتابه المرجعي.</li>
+            </ol>
+          </dd>
+        </div>
+      </dl>
+
+      <div class="mt-4 bg-wash/75 border-r-4 border-mushaf rounded-l-xl p-4">
+        <h2 class="text-base font-bold text-mushafdark mb-1">الفكرة التعليمية (<bdi class="en" lang="en" dir="ltr">How to</bdi>): «المفتش الصوتي: أين اختفت الحركة؟»</h2>
+        <p class="text-sm sm:text-base text-ink">
+          لأن مفهوم الوقف بديهي لا يُشرح بمقدمة نظرية (لا تُفسّر الماء بالماء)، يدخل المعلم مباشرةً بلحظة دهشة بين العين والأذن: يرى الطالب كلمةً محفوظةً مشكولةً على الشاشة (<span class="q text-lg">الْعَالَمِينَ</span>)، ويسمع المعلم يقف عليها بالسكون الصحيح (<span class="q text-lg">الْعَالَمِينْ</span>)، فيتساءل: أين ذهبت الحركة؟ ومن هذا اللغز تنطلق رحلة من مستويين: كشف قانون السكون الأصلي وثبات المد، ثم اصطياد العلامات الثلاث التي تخالف السكون المعتاد واحدةً تلو أخرى.
+        </p>
+        <p class="mt-2 text-xs sm:text-sm text-muted">
+          <strong class="text-ink">ضوابط قبل الحصة:</strong> الدعاء للطالب باسمه · بلا مصحف ملون · بلا كتابة للقرآن بحروف لاتينية · عدم اختبار الأعجمي في المصطلح العربي · التصحيح المتدفق.
+        </p>
+      </div>
+    </header>
+
+    <nav aria-label="التنقل السريع بين الخطوات العشر" class="no-print mb-8 bg-white border border-rule rounded-xl p-4">
+      <h2 class="text-sm font-bold text-muted mb-2.5">الخطوات العشر لخطة الجوكر</h2>
+      <ol class="grid grid-cols-2 sm:grid-cols-5 gap-2 text-sm">
+        <li><a href="#s1" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">1. المثير</a></li>
+        <li><a href="#s2" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">2. التفسير</a></li>
+        <li><a href="#s3" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">3. الربط بالمحفوظ</a></li>
+        <li><a href="#s4" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">4. الحالة الأولى</a></li>
+        <li><a href="#s5" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">5. الشرط</a></li>
+        <li><a href="#s6" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">6. ضبط الأداء</a></li>
+        <li><a href="#s7" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">7. التطبيق</a></li>
+        <li><a href="#s8" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">8. المدود والبقية</a></li>
+        <li><a href="#s9" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">9. الحالات الثلاث</a></li>
+        <li><a href="#s10" class="block px-2.5 py-1.5 rounded-lg bg-paper border border-rule text-mushafdark font-semibold hover:bg-wash">10. الفحص والكتاب</a></li>
+      </ol>
+    </nav>
+
+    <main id="steps" class="space-y-6">
+      <section id="s1" aria-labelledby="h1" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h1" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 1: عرض المثير</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">الاستثارة · <bdi class="en" lang="en" dir="ltr">Provocation</bdi></span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> كسر الرتابة بلُغز سمعي-بصري من محفوظ الطالب دون تحريف لفظ قرآني، وفتح فجوة الفضول.</p>
+        <div class="space-y-2.5">
+          <p class="p-3 rounded-xl bg-paper border border-rule text-sm sm:text-base"><strong class="text-mushafdark">التنفيذ العملي:</strong> يعرض المعلم <span class="q">الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ</span> (الفاتحة: 2) مشكولةً، ثم يقف على <span class="q">الْعَالَمِينَ</span> بالسكون الصحيح (<span class="q">الْعَالَمِينْ</span>).</p>
+          <p><strong class="text-mushafdark">المعلم:</strong> انظر إلى آخر حرفٍ في <span class="q">الْعَالَمِينَ</span> واسمع صوتي حين وقفتُ: أين ذهبت الفتحة التي تراها بعينك؟</p>
+          <p class="pr-4 border-r-2 border-rule text-muted"><strong class="text-ink">الطالب:</strong> اختفت حين توقفتَ.</p>
+          <p><strong class="text-mushafdark">المعلم (فجوة الفضول):</strong> احتفظ بهذا اللغز في جيبك إلى آخر الحصة: أيُّ علاماتٍ في آخر الكلمات ترفض أن تصير سكوناً عادياً عند الوقف؟</p>
+        </div>
+      </section>
+
+      <section id="s2" aria-labelledby="h2" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h2" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 2: تفسير المثير</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">الاكتشاف الموجّه والملكية</span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> استنتاج قاعدة السكون بلسان الطالب وتقديم المعنى قبل المصطلح مع ربطه بكلامه اليومي.</p>
+        <div class="space-y-2.5">
+          <p><strong class="text-mushafdark">المعلم:</strong> ماذا صار على النون الأخيرة في <span class="q">الْعَالَمِينَ</span> بدل الفتحة؟</p>
+          <div class="p-3.5 rounded-xl bg-ochrewash border-r-4 border-ochre text-sm sm:text-base space-y-1">
+            <p><strong class="text-ochre">تلميح (خطة ب):</strong> أسمعتَ حركةً مفتوحةً أم توقُّفاً ساكناً بلا حركة؟</p>
+            <p><strong class="text-ochre">طريق آخر (خطة ج):</strong> جرّب نطق كلمة من يومك في آخر جملةٍ وتوقّف تماماً؛ ماذا حدث لآخر صوتها؟</p>
+            <p><strong class="text-mushafdark">الجواب:</strong> صار آخر الحرف ساكناً (<bdi class="en" lang="en" dir="ltr">Sukoon</bdi>).</p>
+          </div>
+          <p class="p-3 rounded-xl bg-wash/60 border-r-4 border-mushaf text-sm sm:text-base"><strong class="text-mushafdark">المعلم (شرح — المعنى قبل الاسم):</strong> هذا القانون الأول في الوقف: حين تقف على كلمةٍ تضع على آخر حرفها سكوناً (<bdi class="en" lang="en" dir="ltr">Stop with Sukoon</bdi>).</p>
+          <p><strong class="text-mushafdark">المعلم (ملخص مرحلي):</strong> لخّص في جملة واحدة ما يفعله الوقف بحركة الحرف الأخير.</p>
+        </div>
+      </section>
+
+      <section id="s3" aria-labelledby="h3" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h3" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 3: ربط المثير بكلمة من المحفوظ</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">التعلم بالتجربة · <bdi class="en" lang="en" dir="ltr">Experiential</bdi></span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> نقل الاكتشاف إلى آيات يحفظها الطالب ليصفو ذهنه للتغير الصوتي بلا عناء تهجٍّ.</p>
+        <div class="space-y-2.5">
+          <p><strong class="text-mushafdark">المعلم:</strong> اقرأ من حفظك <span class="q">مَالِكِ يَوْمِ الدِّينِ</span> (1:4) ثم <span class="q">قُلْ هُوَ اللَّهُ أَحَدٌ</span> (112:1)، وقف على آخر كل آية.</p>
+          <p><strong class="text-mushafdark">المعلم:</strong> كانت على <span class="q">الدِّينِ</span> كسرة وعلى <span class="q">أَحَدٌ</span> ضمتان؛ ماذا سمعتَ في صوتك حين وقفتَ عليهما؟</p>
+          <p class="p-3 rounded-xl bg-paper border border-rule text-sm sm:text-base"><strong class="text-mushafdark">الجواب:</strong> اختفت الكسرة والتنوين، ووقف اللسان بسكون على النون والدال.</p>
+        </div>
+      </section>
+
+      <section id="s4" aria-labelledby="h4" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h4" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 4: اكتشاف الحالة الأولى بالمقارنة</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">التباين · <bdi class="en" lang="en" dir="ltr">Contrast</bdi></span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> تثبيت الحالة الأولى (المتحرك بالفتحة) بمقارنة الكلمة نفسها وصلاً ووقفاً (المهارة أولاً والمتغيرات لاحقاً).</p>
+        <div class="space-y-2.5">
+          <p class="p-3 rounded-xl bg-paper border border-rule text-sm sm:text-base"><strong class="text-mushafdark">التنفيذ العملي:</strong> يعرض المعلم <span class="q">عَمَلَ</span> (الكتاب ص3) و<span class="q">جَمَعَ</span> (الهمزة: 2) ويقرؤها متصلةً ثم واقفاً عليها.</p>
+          <p><strong class="text-mushafdark">المعلم:</strong> قارن بين <span class="q">جَمَعَ مَالًا</span> متصلةً وبين وقوفك على <span class="q">جَمَعَ</span> وحدها: ما الفارق الوحيد في العين الأخيرة؟</p>
+          <div class="p-3.5 rounded-xl bg-ochrewash border-r-4 border-ochre text-sm sm:text-base space-y-1">
+            <p><strong class="text-ochre">تلميح (خطة ب):</strong> اسمع العين في الوصل ثم في الوقف (<span class="q">جَمَعْ</span>)؛ أين بقيت الفتحة وأين صارت سكوناً؟</p>
+            <p><strong class="text-mushafdark">الجواب:</strong> بقيت الفتحة في الوصل وصارت سكوناً عند الوقف.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="s5" aria-labelledby="h5" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h5" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 5: اكتشاف الشرط</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">التوقع والتباين</span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> تمييز أن التسكين يقع عند الوقف فحسب لا في وسط الكلام، ويشمل الفتحة والكسرة والضمة وتنوين الكسر والضم.</p>
+        <div class="space-y-2.5">
+          <p><strong class="text-mushafdark">المعلم:</strong> لو وصلتَ <span class="q">الْحَمْدُ</span> بلفظ <span class="q">لِلَّهِ</span>، ماذا يبقى على الدال؟ ولو وقفتَ على <span class="q">الْحَمْدُ</span> وحدها، ماذا يصير عليها؟</p>
+          <p class="p-3 rounded-xl bg-paper border border-rule text-sm sm:text-base"><strong class="text-mushafdark">الجواب:</strong> في الوصل تبقى الضمة، وعند الوقف تصير سكوناً (<span class="q">الْحَمْدْ</span>).</p>
+          <p><strong class="text-mushafdark">المعلم:</strong> في <span class="q">نَارٌ</span> و<span class="q">مَّأۡكُولٍ</span> (الفيل: 5)، ماذا تتوقع عند الوقف: بقاء التنوين أم السكون؟</p>
+          <p class="p-3 rounded-xl bg-paper border border-rule text-sm sm:text-base"><strong class="text-mushafdark">الجواب:</strong> السكون (<span class="q">نَارْ</span>، <span class="q">مَّأۡكُولْ</span>)؛ فشرط التسكين هو الوقف، ويعمّ العلامات الخمس (<span class="q">◌َ - ◌ِ - ◌ٍ - ◌ُ - ◌ٌ</span>).</p>
+        </div>
+      </section>
+
+      <section id="s6" aria-labelledby="h6" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h6" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 6: ضبط الأداء والتطعيم ضد الأخطاء</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">النمذجة · <bdi class="en" lang="en" dir="ltr">Modeling</bdi></span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> تأمين النطق الأول الصحيح (استمع، كرّر، اقرأ)، وتحصين الطالب ضد اختلاس الحركة وإضعاف الحرف المشدد.</p>
+        <div class="space-y-3">
+          <p class="p-3.5 rounded-xl bg-wash border-2 border-mushaf"><strong class="text-mushafdark">المعلم (نموذج):</strong> استمع إليّ، ثم كرّر ثلاثاً، ثم اقرأ وحدك وقفاً: <span class="q">جَمَعَ</span> ← <span class="q">جَمَعْ</span>، <span class="q">دِينِ</span> ← <span class="q">دِينْ</span>، <span class="q">نَارٌ</span> ← <span class="q">نَارْ</span>.</p>
+          <div class="p-3.5 rounded-xl bg-paper border border-rule space-y-1.5">
+            <h3 class="font-bold text-mushafdark text-base">تطعيم 1: سكون صافٍ بلا اختلاس</h3>
+            <p><strong class="text-mushafdark">المعلم:</strong> راقب آخر النون في <span class="q">دِينْ</span>: كيف يثبت اللسان في مخرجه بلا صوت حركةٍ خفية بعده؟ ثم نمذجة <span class="q">دِينْ</span> و<span class="q">زُرۡتُمُ</span> ← <span class="q">زُرْتُمْ</span>.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-paper border border-rule space-y-1.5">
+            <h3 class="font-bold text-mushafdark text-base">تطعيم 2: الوقف على الحرف المشدّد</h3>
+            <p><strong class="text-mushafdark">المعلم:</strong> حين تسقط الحركة عن اللام المشددة في <span class="q">فَصَلِّ</span> (الكوثر: 2) و<span class="q">كُلٌّ</span>، ماذا يبقى منها؟ ← <strong class="text-mushafdark">الجواب:</strong> يبقى ثقل الشدة مع السكون بلا فكّ.</p>
+            <p class="p-2.5 rounded-lg bg-wash border border-mushaf text-sm sm:text-base"><strong class="text-mushafdark">المعلم (نموذج):</strong> استمع وكرّر واقرأ <span class="q">فَصَلِّ</span> و<span class="q">كُلٌّ</span> و<span class="q">عَدُوٌّ</span> وقفاً.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="s7" aria-labelledby="h7" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h7" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 7: التطبيق من محفوظ الطالب</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">الاختيار وفحص الأداء</span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> تطبيق السكون داخل سور يختارها الطالب من حفظه مع التصحيح المتدفق.</p>
+        <div class="space-y-2.5">
+          <p><strong class="text-mushafdark">المعلم:</strong> اختر سورة قصيرة تحفظها (الفلق أو الفيل أو التكاثر أو الكوثر) وقف فيها على ثلاث كلماتٍ تنتهي بحركاتٍ أو تنوين كسر أو ضم.</p>
+          <p class="p-3 rounded-xl bg-ochrewash border-r-4 border-ochre text-sm sm:text-base"><strong class="text-ochre">تلميح (خطة ب):</strong> جرّب الوقف على <span class="q">الْفَلَقِ</span> (113:1) و<span class="q">مَّأۡكُولٍ</span> (105:5) و<span class="q">زُرۡتُمُ</span> (102:2).</p>
+          <p><strong class="text-mushafdark">المعلم:</strong> أيُّ وقفةٍ منها كانت أصفى سكوناً في سمعك؟</p>
+        </div>
+      </section>
+
+      <section id="s8" aria-labelledby="h8" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h8" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 8: بقية الحالات الأساسية (ثبات حروف المد)</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">التباين والخريطة الذهنية</span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> استكمال جدول السكون (<span class="q text-base">عَمَلَ / عَمَلِ / عَمَلٍ / عَمَلُ / عَمَلٌ</span> ← <span class="q text-base">عَمَلْ</span>) واكتشاف ثبات حروف المد (<span class="q text-base">ا - و - ي</span>) عند الوقف.</p>
+        <div class="space-y-2.5">
+          <p class="p-3 rounded-xl bg-paper border border-rule text-sm sm:text-base"><strong class="text-mushafdark">التنفيذ العملي:</strong> يعرض المعلم أمثلة الكتاب (ص3): <span class="q">يَدَآ</span>، <span class="q">إِلَىٰ</span>، <span class="q">أَبِي</span>، <span class="q">فِي</span>، <span class="q">قَالُواْ</span>.</p>
+          <p><strong class="text-mushafdark">المعلم:</strong> قف على <span class="q">أَبِي</span> ثم <span class="q">قَالُواْ</span> ثم <span class="q">إِلَىٰ</span>. ما الذي تغيّر في آخرها عند الوقف؟</p>
+          <div class="p-3.5 rounded-xl bg-ochrewash border-r-4 border-ochre text-sm sm:text-base space-y-1">
+            <p><strong class="text-ochre">تلميح (خطة ب):</strong> انظر إلى آخر حرفٍ فيها (<span class="q">ي</span>، <span class="q">و</span>، <span class="q">ىٰ</span>) — ما الحركة المكتوبة عليه؟</p>
+            <p><strong class="text-mushafdark">الجواب:</strong> لا حركة عليه أصلاً؛ فحروف المد (<span class="q">ا - و - ي</span>) ساكنة أصلاً فلا يتغير فيها شيء (<bdi class="en" lang="en" dir="ltr">No change</bdi>).</p>
+          </div>
+          <p><strong class="text-mushafdark">المعلم (ملخص مرحلي):</strong> حتى الآن، أيُّ الكلمات نضع عليها سكوناً عند الوقف، وأيُّها تبقى بلا تغيير؟</p>
+        </div>
+      </section>
+
+      <section id="s9" aria-labelledby="h9" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h9" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 9: الحالات الثلاث الخاصة (إغلاق فجوة الفضول)</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">التوقع · التباين · النمذجة</span>
+        </div>
+        <p class="text-sm text-muted mb-3"><strong class="text-ink">الهدف:</strong> الإجابة عن لغز الخطوة 1 بكشف الحالات الثلاث الخاصة في الكتاب (ص4) حالةً تلو أخرى.</p>
+        <div class="space-y-4">
+          <p><strong class="text-mushafdark">المعلم:</strong> حان وقت فتح اللغز الذي خبأناه أول الحصة: ما العلامات الثلاث التي لا تقبل السكون العادي؟</p>
+
+          <div class="p-4 rounded-xl bg-paper border border-rule space-y-2">
+            <h3 class="font-bold text-mushafdark">1. تنوين الفتح (<span class="q text-lg">◌ً</span> ← <span class="q text-lg">◌َا</span>)</h3>
+            <p><strong class="text-mushafdark">المعلم:</strong> سقط التنوين في <span class="q">عَمَلٍ</span> فصار سكوناً، فماذا تحوّل إليه تنوين الفتح في <span class="q">عَمَلًا</span> و<span class="q">مَآءً</span> عند الوقف (<span class="q">عَمَلَا</span>، <span class="q">مَآءَا</span>)؟</p>
+            <p class="text-sm text-muted"><strong class="text-ochre">تلميح:</strong> اسمع طول الصوت في آخر <span class="q">عَمَلَا</span>؛ أي حرف مدٍّ ظهر؟ ← <strong class="text-mushafdark">الجواب:</strong> يتحول تنوين الفتح إلى ألف مدٍّ (حركتين).</p>
+            <p class="p-2.5 rounded-lg bg-wash border border-mushaf text-sm sm:text-base"><strong class="text-mushafdark">المعلم (نموذج):</strong> استمع وكرّر واقرأ <span class="q">مَالًا</span> (104:2)، <span class="q">كُفُوًا</span> (112:4)، <span class="q">تَوَّابًا</span> (110:3).</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-paper border border-rule space-y-2">
+            <h3 class="font-bold text-mushafdark">2. التاء المربوطة (<span class="q text-lg">ة / ـة</span> ← <span class="q text-lg">هْ / ـهْ</span>)</h3>
+            <p><strong class="text-mushafdark">المعلم:</strong> الكلمات <span class="q">لُّمَزَةٍ</span> و<span class="q">مُّؤۡصَدَةٌ</span> و<span class="q">جَنَّةً</span> تنتهي بتاء مربوطة؛ أيُّ حرفٍ سمعتَه في آخرها حين وقفتُ (<span class="q">لُّمَزَهْ</span>، <span class="q">جَنَّهْ</span>)؟</p>
+            <p class="text-sm text-muted"><strong class="text-mushafdark">الجواب (مع تطعيم):</strong> تتحول التاء المربوطة إلى هاء ساكنة (<span class="q">هْ</span>) أياً كانت حركتها، حتى مع تنوين الفتح (<span class="q">جَنَّةً</span> ← <span class="q">جَنَّهْ</span>، بلا ألف!).</p>
+            <p class="p-2.5 rounded-lg bg-wash border border-mushaf text-sm sm:text-base"><strong class="text-mushafdark">المعلم (نموذج):</strong> استمع وكرّر واقرأ <span class="q">وَٰحِدَةً</span>، <span class="q">رَقَبَةٍ</span> (90:13)، <span class="q">حَامِيَةٌ</span> (101:11).</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-paper border border-rule space-y-2">
+            <h3 class="font-bold text-mushafdark">3. هاء الضمير مع الواو أو الياء الصغيرتين (<span class="q text-lg">هُۥ / هِۦ</span> ← <span class="q text-lg">هْ</span>)</h3>
+            <p><strong class="text-mushafdark">المعلم:</strong> أين ذهبت الواو الصغيرة في <span class="q">مَالَهُۥ</span> (104:3) والياء الصغيرة في <span class="q">بِهِۦ</span> و<span class="q">هَٰذِهِۦٓ</span> حين وقفتُ (<span class="q">مَالَهْ</span>، <span class="q">بِهْ</span>)؟</p>
+            <p class="text-sm text-muted"><strong class="text-mushafdark">الجواب:</strong> تسقط الواو أو الياء الصغيرة (ولو فوقها علامة مد مثل <span class="q">رَبُّهُۥٓ</span>) وتُقرأ هاءً ساكنة (<span class="q">هْ</span>).</p>
+            <p class="p-2.5 rounded-lg bg-wash border border-mushaf text-sm sm:text-base"><strong class="text-mushafdark">المعلم (نموذج):</strong> استمع وكرّر واقرأ <span class="q">إِثۡمُهُۥ</span>، <span class="q">مَالَهُۥ</span>، <span class="q">طَعَامِهِۦ</span>.</p>
+          </div>
+
+          <p><strong class="text-mushafdark">المعلم (ملخص مرحلي):</strong> اذكر في جملة واحدة الحالات الثلاث الخاصة وما تصير إليه كل واحدة عند الوقف.</p>
+        </div>
+      </section>
+
+      <section id="s10" aria-labelledby="h10" class="step bg-white border border-rule rounded-2xl p-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-3.5 border-b border-rule">
+          <h2 id="h10" class="font-kufi text-xl sm:text-2xl font-bold text-mushafdark">الخطوة 10: فحص الأداء، والعودة إلى الكتاب، والربط الإيماني</h2>
+          <span class="px-3 py-0.5 text-xs font-bold rounded-full bg-wash text-mushafdark border border-rule">نقل المهارة والختام</span>
+        </div>
+        <div class="space-y-4">
+          <div class="space-y-2">
+            <h3 class="font-bold text-mushafdark">فحص الأداء (أمثلة جديدة لم تُعرض في الحصة)</h3>
+            <p><strong class="text-mushafdark">المعلم:</strong> تحدّي المفتش الأخير على أربع كلمات جديدة؛ سمِّ الحكم بصوتٍ مسموعٍ قبل أن تقف على كل كلمة:</p>
+            <ol class="list-decimal list-inside space-y-1.5 bg-paper border border-rule rounded-xl p-3.5 text-sm sm:text-base">
+              <li><span class="q">ضَبْحًا</span> (العاديات: 1) ← تنوين فتح يتحول إلى ألف مد (<span class="q">ضَبْحَا</span>).</li>
+              <li><span class="q">رَاضِيَةٍ</span> (القارعة: 7) ← تاء مربوطة تصير هاءً ساكنة (<span class="q">رَاضِيَهْ</span>).</li>
+              <li><span class="q">ثَمَرِهِۦ</span> (الكتاب ص4) ← تسقط الياء الصغيرة وتصير هاءً ساكنة (<span class="q">ثَمَرِهْ</span>).</li>
+              <li><span class="q">وَبَثَّ</span> (الكتاب ص3) ← سكون على الثاء مع إبقاء تشديدها.</li>
+            </ol>
+            <p><strong class="text-mushafdark">المعلم (سؤال المسافة):</strong> اقرأ <span class="q">وَيْلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍ</span> (104:1) و<span class="q">الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ</span> (1:2) الآن؛ ما الذي تغيّر في وقوفك وفهمك بين أول الحصة وآخرها؟</p>
+            <div class="p-3.5 rounded-xl bg-mushafdark text-white text-sm sm:text-base">
+              <strong>معيار النجاح:</strong> يقف الطالب بالسكون الصافي على الحركات الخمس بلا اختلاس، ويُبقي حروف المد بلا تغيير، ويميّز الحالات الثلاث الخاصة ويطبّقها على كلمات جديدة، ويشرح بلسانه كيف تغيّر أداؤه.
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-rule space-y-1.5">
+            <h3 class="font-bold text-mushafdark">العودة إلى الكتاب (الخطوة 10 من الجوكر)</h3>
+            <p><strong class="text-mushafdark">المعلم:</strong> افتح كتاب <bdi class="en" lang="en" dir="ltr">Tajweed On The Run</bdi> على صفحتي 3 و4، ودُلَّني على قانون السكون، وثبات المد، والصفوف الثلاثة للحالات الخاصة التي اكتشفتها اليوم.</p>
+          </div>
+
+          <div class="pt-3 border-t border-rule space-y-1.5">
+            <h3 class="font-bold text-mushafdark">الربط الإيماني</h3>
+            <p><strong class="text-mushafdark">المعلم:</strong> حين تعتني بآخر كل كلمة من كلام الله عند الوقف فلا تُفسد حرفها ولا تستعجل فيها، ماذا يكشف لك هذا عن تعظيمك لكلام ربك ومحبتك له؟</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="mt-10 pt-5 border-t border-rule text-sm text-muted flex flex-wrap items-center justify-between gap-2">
+      <p>إعداد: كمال ياسر · تكليف مبادرة صناعة النخبة</p>
+      <a href="#steps" class="no-print text-mushaf font-semibold underline underline-offset-4 hover:text-mushafdark">العودة إلى أعلى الخطوات</a>
+    </footer>
+  </div>
+</body>
+</html>
