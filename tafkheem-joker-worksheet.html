@@ -23,14 +23,30 @@
     };
   </script>
   <style>
-    :focus-visible { outline: 3px solid #8A5A12; outline-offset: 2px; }
+    :root {
+      --color-paper: #F6F8F7;
+      --color-ink: #16302D;
+      --color-primary: #0E5B55;
+      --color-primary-dark: #0A4440;
+      --color-accent: #8A5A12;
+      --color-wash: #E4EEEB;
+    }
+    html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+    body { overflow-wrap: break-word; }
+    h1, h2 { text-wrap: balance; }
+    a, button { touch-action: manipulation; }
+    :focus-visible { outline: 3px solid var(--color-accent); outline-offset: 2px; border-radius: 0.375rem; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
     .ar {
       font-family: "Amiri", serif;
       font-size: 1.28em;
       line-height: 1.65;
       unicode-bidi: isolate;
       font-weight: 700;
-      color: #0A4440;
+      color: var(--color-primary-dark);
       padding: 0 0.12em;
     }
     .ar-keep { white-space: nowrap; }
@@ -42,36 +58,37 @@
   </style>
 </head>
 <body class="bg-paper text-ink font-sans text-base leading-relaxed antialiased">
-  <a href="#steps" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-mushafdark focus:text-white focus:px-3 focus:py-1.5 focus:rounded font-semibold">
+  <a href="#steps" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:inline-flex focus:items-center focus:min-h-[44px] focus:bg-mushafdark focus:text-white focus:px-4 focus:py-2 focus:rounded-lg font-semibold">
     Skip to cheat sheet
   </a>
 
-  <main class="max-w-3xl mx-auto px-4 py-6 sm:py-8">
+  <main id="steps" tabindex="-1" class="max-w-3xl mx-auto px-4 py-6 sm:py-8">
     <header class="pb-4 mb-5 border-b border-rule">
-      <div class="flex flex-wrap items-baseline justify-between gap-2">
-        <h1 class="text-2xl sm:text-3xl font-bold text-mushafdark">
+      <div class="flex flex-wrap items-start justify-between gap-3">
+        <h1 class="min-w-0 text-2xl sm:text-3xl font-bold text-mushafdark leading-tight">
           Heavy &amp; Light Letters
           <bdi class="ar ml-1" lang="ar" dir="rtl">التفخيم والترقيق</bdi>
-          <span class="block text-sm font-semibold uppercase tracking-wider text-ochre mt-0.5">10-Step Joker Plan · Teacher Cheat Sheet</span>
+          <span class="block text-sm font-semibold uppercase tracking-wider text-ochre mt-1">10-Step Joker Plan · Teacher Cheat Sheet</span>
         </h1>
-        <button type="button" onclick="window.print()" class="no-print px-3 py-1 text-sm font-semibold text-mushafdark bg-white border border-rule rounded-lg hover:bg-wash">
-          Print
+        <button type="button" onclick="window.print()" class="no-print cursor-pointer inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2 text-sm font-semibold text-mushafdark bg-white border border-rule rounded-xl hover:bg-wash active:scale-[0.98] transition-all duration-150 motion-reduce:active:scale-100">
+          <svg aria-hidden="true" class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span>Print</span>
         </button>
       </div>
-      <p class="mt-2.5 text-sm text-muted">
-        <strong class="text-ink">Ages 8–11</strong> · English beginner · 1-to-1 online · <strong class="text-ink">Scope:</strong> <bdi class="ar text-base" lang="ar" dir="rtl">خ ص ض غ ط ق ظ</bdi> + <bdi class="ar text-base" lang="ar" dir="rtl">ا</bdi> &amp; <bdi class="ar text-base" lang="ar" dir="rtl">اللَّه</bdi> (no ranks; <bdi class="ar text-base" lang="ar" dir="rtl">ر</bdi> later).
+      <p class="mt-3 text-sm sm:text-base text-muted">
+        <strong class="text-ink">Reference:</strong> <em>Tajweed On The Run</em> (pp. 7–8) · <strong class="text-ink">Ages 8–11</strong> · English beginner · 1-to-1 online.
       </p>
       <p class="mt-1 text-sm text-muted">
-        <strong class="text-ink">Guardrails:</strong> Dua first · No color Mushaf · No Latin Quran spelling · Never test Arabic terms · Flowing correction.
+        <strong class="text-ink">Scope:</strong> 7 Always-Heavy (<bdi class="ar text-base" lang="ar" dir="rtl">خ ص ض غ ط ق ظ</bdi>) + <bdi class="ar text-base" lang="ar" dir="rtl">ر</bdi> + <bdi class="ar text-base ar-keep" lang="ar" dir="rtl">ٱللَّهُ / ٱللَّهُمَّ</bdi> (no ranks). <strong class="text-ink">Guardrails:</strong> Dua first · No color Mushaf · No Latin Quran spelling · Never test Arabic terms · Flowing correction.
       </p>
     </header>
 
-    <section id="steps" aria-label="Ten Joker Plan Steps">
+    <section aria-label="Ten Joker Plan Steps">
       <ol class="space-y-3">
-        <li class="step bg-white border border-rule rounded-xl p-3.5 sm:p-4">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
-            <h2 class="font-bold text-mushafdark">1. Stimulus</h2>
-            <span class="text-xs font-semibold text-ochre uppercase tracking-wide">Provocation</span>
+        <li class="step bg-white border border-rule rounded-xl p-4">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
+            <h2 class="min-w-0 font-bold text-lg text-mushafdark">1. Stimulus</h2>
+            <span class="shrink-0 whitespace-nowrap text-sm font-semibold text-ochre">Provocation</span>
           </div>
           <ul class="list-disc list-inside space-y-1 text-sm sm:text-base">
             <li>Say <strong>"top"</strong> twice: thin/smiling, then deep/full (hall echo). Ask: <em>"Which sounded bigger?"</em></li>
@@ -79,10 +96,10 @@
           </ul>
         </li>
 
-        <li class="step bg-white border border-rule rounded-xl p-3.5 sm:p-4">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
-            <h2 class="font-bold text-mushafdark">2. Interpret</h2>
-            <span class="text-xs font-semibold text-ochre uppercase tracking-wide">Discovery · Metaphor · Ownership</span>
+        <li class="step bg-white border border-rule rounded-xl p-4">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
+            <h2 class="min-w-0 font-bold text-lg text-mushafdark">2. Interpret</h2>
+            <span class="shrink-0 whitespace-nowrap text-sm font-semibold text-ochre">Discovery · Metaphor · Ownership</span>
           </div>
           <ul class="list-disc list-inside space-y-1 text-sm sm:text-base">
             <li>Ask: <em>"What changed in my voice?"</em> (Plan B: whistle vs echo in a giant hall.)</li>
@@ -91,10 +108,10 @@
           </ul>
         </li>
 
-        <li class="step bg-white border border-rule rounded-xl p-3.5 sm:p-4">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
-            <h2 class="font-bold text-mushafdark">3. Quran Link</h2>
-            <span class="text-xs font-semibold text-ochre uppercase tracking-wide">Memorised Verse</span>
+        <li class="step bg-white border border-rule rounded-xl p-4">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
+            <h2 class="min-w-0 font-bold text-lg text-mushafdark">3. Quran Link</h2>
+            <span class="shrink-0 whitespace-nowrap text-sm font-semibold text-ochre">Memorised Verse</span>
           </div>
           <ul class="list-disc list-inside space-y-1 text-sm sm:text-base">
             <li>Student recites <bdi class="ar" lang="ar" dir="rtl">اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ</bdi> (1:6).</li>
@@ -102,88 +119,88 @@
           </ul>
         </li>
 
-        <li class="step bg-white border border-rule rounded-xl p-3.5 sm:p-4">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
-            <h2 class="font-bold text-mushafdark">4. First Letter</h2>
-            <span class="text-xs font-semibold text-ochre uppercase tracking-wide">Contrast</span>
+        <li class="step bg-white border border-rule rounded-xl p-4">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
+            <h2 class="min-w-0 font-bold text-lg text-mushafdark">4. First Letter</h2>
+            <span class="shrink-0 whitespace-nowrap text-sm font-semibold text-ochre">Contrast</span>
           </div>
           <ul class="list-disc list-inside space-y-1 text-sm sm:text-base">
-            <li>Compare <bdi class="ar" lang="ar" dir="rtl">طَ</bdi> in <bdi class="ar" lang="ar" dir="rtl">الصِّرَاطَ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">تَ</bdi> in <bdi class="ar" lang="ar" dir="rtl">الْمُسْتَقِيمَ</bdi> — same spot, same fathah.</li>
+            <li>Compare <bdi class="ar" lang="ar" dir="rtl">طَ</bdi> in <bdi class="ar" lang="ar" dir="rtl">الصِّرَاطَ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">تَ</bdi> in <bdi class="ar" lang="ar" dir="rtl">الْمُسْتَقِيمَ</bdi> — same tongue spot, same fathah.</li>
             <li>Plan B: <bdi class="ar" lang="ar" dir="rtl">طَيْرًا</bdi> (105:3) vs <bdi class="ar" lang="ar" dir="rtl">تَبَّتْ</bdi> (111:1) &rarr; <bdi class="ar" lang="ar" dir="rtl">ط</bdi> is Heavy, <bdi class="ar" lang="ar" dir="rtl">ت</bdi> is Light.</li>
           </ul>
         </li>
 
-        <li class="step bg-white border border-rule rounded-xl p-3.5 sm:p-4">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
-            <h2 class="font-bold text-mushafdark">5. Condition</h2>
-            <span class="text-xs font-semibold text-ochre uppercase tracking-wide">Prediction · Contrast</span>
+        <li class="step bg-white border border-rule rounded-xl p-4">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
+            <h2 class="min-w-0 font-bold text-lg text-mushafdark">5. Condition</h2>
+            <span class="shrink-0 whitespace-nowrap text-sm font-semibold text-ochre">Prediction · Contrast</span>
           </div>
           <ul class="list-disc list-inside space-y-1 text-sm sm:text-base">
-            <li>Test dammah (<bdi class="ar" lang="ar" dir="rtl">وَطُورِ</bdi> 95:2 vs <bdi class="ar" lang="ar" dir="rtl">وَالتِّينِ</bdi> 95:1) and kasrah &rarr; <bdi class="ar" lang="ar" dir="rtl">ط</bdi> is <strong>Always Heavy</strong> with every vowel.</li>
+            <li>Test all vowels (p. 8): <bdi class="ar" lang="ar" dir="rtl">طَٰغِينَ</bdi> (fathah), <bdi class="ar" lang="ar" dir="rtl">طُوبَىٰ</bdi> (dammah), <bdi class="ar" lang="ar" dir="rtl">طِبۡتُمۡ</bdi> (kasrah), <bdi class="ar" lang="ar" dir="rtl">إِطۡعَٰمٌ</bdi> (sukoon) &rarr; <bdi class="ar" lang="ar" dir="rtl">ط</bdi> is <strong>Always Heavy</strong>.</li>
             <li>Say <bdi class="ar" lang="ar" dir="rtl">تَ</bdi> then <bdi class="ar" lang="ar" dir="rtl">طَ</bdi>: student feels the <strong>back of the tongue rise</strong> to fill the mouth.</li>
           </ul>
         </li>
 
-        <li class="step bg-white border border-rule rounded-xl p-3.5 sm:p-4">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
-            <h2 class="font-bold text-mushafdark">6. Performance &amp; Inoculation</h2>
-            <span class="text-xs font-semibold text-ochre uppercase tracking-wide">Modeling</span>
+        <li class="step bg-white border border-rule rounded-xl p-4">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
+            <h2 class="min-w-0 font-bold text-lg text-mushafdark">6. Performance &amp; Inoculation</h2>
+            <span class="shrink-0 whitespace-nowrap text-sm font-semibold text-ochre">Modeling</span>
           </div>
           <ul class="list-disc list-inside space-y-1 text-sm sm:text-base">
-            <li><strong>Model (listen, repeat, read):</strong> <bdi class="ar" lang="ar" dir="rtl">طَيْرًا</bdi> and <bdi class="ar" lang="ar" dir="rtl">الصِّرَاطَ</bdi>.</li>
+            <li><strong>Model (listen, repeat, read):</strong> <bdi class="ar" lang="ar" dir="rtl">طَيْرًا</bdi>, <bdi class="ar" lang="ar" dir="rtl">طُوبَىٰ</bdi>, <bdi class="ar" lang="ar" dir="rtl">طِبۡتُمۡ</bdi>.</li>
             <li><strong>Trap 1 — No lip rounding:</strong> Check camera on <bdi class="ar" lang="ar" dir="rtl">طَ</bdi> — lips stay relaxed/open, never an "o" circle. Model <bdi class="ar" lang="ar" dir="rtl">طَعَامِ</bdi> (107:3).</li>
             <li><strong>Trap 2 — Light neighbours:</strong> In <bdi class="ar" lang="ar" dir="rtl">الْحَطَبِ</bdi> (111:4), keep <bdi class="ar" lang="ar" dir="rtl">حَ</bdi> and <bdi class="ar" lang="ar" dir="rtl">بِ</bdi> light (tall giant between two small friends).</li>
           </ul>
         </li>
 
-        <li class="step bg-white border border-rule rounded-xl p-3.5 sm:p-4">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
-            <h2 class="font-bold text-mushafdark">7. Application</h2>
-            <span class="text-xs font-semibold text-ochre uppercase tracking-wide">Choice · Memory</span>
+        <li class="step bg-white border border-rule rounded-xl p-4">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
+            <h2 class="min-w-0 font-bold text-lg text-mushafdark">7. Application</h2>
+            <span class="shrink-0 whitespace-nowrap text-sm font-semibold text-ochre">Choice · Memory</span>
           </div>
           <ul class="list-disc list-inside space-y-1 text-sm sm:text-base">
-            <li>Student picks a memorised short surah and reads 3 <bdi class="ar" lang="ar" dir="rtl">ط</bdi> words aloud: <bdi class="ar" lang="ar" dir="rtl">طَيْرًا</bdi> (105:3), <bdi class="ar" lang="ar" dir="rtl">أَطْعَمَهُم</bdi> (106:4), <bdi class="ar" lang="ar" dir="rtl">طَعَامِ</bdi> (107:3), <bdi class="ar" lang="ar" dir="rtl">الْحَطَبِ</bdi> (111:4), <bdi class="ar" lang="ar" dir="rtl">وَطُورِ</bdi> (95:2).</li>
+            <li>Student picks a memorised short surah and reads 3 <bdi class="ar" lang="ar" dir="rtl">ط</bdi> words aloud (<bdi class="ar" lang="ar" dir="rtl">طَيْرًا</bdi>, <bdi class="ar" lang="ar" dir="rtl">أَطْعَمَهُم</bdi>, <bdi class="ar" lang="ar" dir="rtl">طَعَامِ</bdi>, <bdi class="ar" lang="ar" dir="rtl">الْحَطَبِ</bdi>, <bdi class="ar" lang="ar" dir="rtl">وَطُورِ</bdi>), then reads the <bdi class="ar" lang="ar" dir="rtl">ط</bdi> row on p. 8.</li>
           </ul>
         </li>
 
-        <li class="step bg-white border border-rule rounded-xl p-3.5 sm:p-4">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
-            <h2 class="font-bold text-mushafdark">8. Remaining 6 Letters</h2>
-            <span class="text-xs font-semibold text-ochre uppercase tracking-wide">Contrast · Modeling</span>
+        <li class="step bg-white border border-rule rounded-xl p-4">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+            <h2 class="min-w-0 font-bold text-lg text-mushafdark">8. Remaining 6 Letters</h2>
+            <span class="shrink-0 whitespace-nowrap text-sm font-semibold text-ochre">Contrast · Modeling</span>
           </div>
-          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-sm sm:text-base mb-2">
-            <li class="bg-paper border border-rule rounded-lg px-2.5 py-1"><bdi class="ar" lang="ar" dir="rtl">ص</bdi> vs <bdi class="ar" lang="ar" dir="rtl">س</bdi>: <bdi class="ar" lang="ar" dir="rtl">الصَّمَدُ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">النَّاسِ</bdi></li>
-            <li class="bg-paper border border-rule rounded-lg px-2.5 py-1"><bdi class="ar" lang="ar" dir="rtl">ض</bdi> vs <bdi class="ar" lang="ar" dir="rtl">د</bdi>: <bdi class="ar" lang="ar" dir="rtl">الضَّالِّينَ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">أَحَدٌ</bdi></li>
-            <li class="bg-paper border border-rule rounded-lg px-2.5 py-1"><bdi class="ar" lang="ar" dir="rtl">ظ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">ذ</bdi>: <bdi class="ar" lang="ar" dir="rtl">تَلَظَّىٰ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">ذَاتَ</bdi></li>
-            <li class="bg-paper border border-rule rounded-lg px-2.5 py-1"><bdi class="ar" lang="ar" dir="rtl">ق</bdi> vs <bdi class="ar" lang="ar" dir="rtl">ك</bdi>: <bdi class="ar" lang="ar" dir="rtl">قُلْ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">كُفُوًا</bdi></li>
-            <li class="bg-paper border border-rule rounded-lg px-2.5 py-1"><bdi class="ar" lang="ar" dir="rtl">خ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">ح</bdi>: <bdi class="ar" lang="ar" dir="rtl">خَلَقَ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">حَاسِدٍ</bdi> <span class="text-xs text-muted">(keep <bdi class="ar text-sm" lang="ar" dir="rtl">لَ</bdi> light)</span></li>
-            <li class="bg-paper border border-rule rounded-lg px-2.5 py-1"><bdi class="ar" lang="ar" dir="rtl">غ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">ع</bdi>: <bdi class="ar" lang="ar" dir="rtl">غَاسِقٍ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">الْعُقَدِ</bdi></li>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm sm:text-base mb-2.5">
+            <li class="bg-paper border border-rule rounded-lg px-3 py-1.5"><bdi class="ar" lang="ar" dir="rtl">ص</bdi> vs <bdi class="ar" lang="ar" dir="rtl">س</bdi>: <bdi class="ar" lang="ar" dir="rtl">صَٰلِحٌ</bdi> / <bdi class="ar" lang="ar" dir="rtl">الصَّمَدُ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">النَّاسِ</bdi></li>
+            <li class="bg-paper border border-rule rounded-lg px-3 py-1.5"><bdi class="ar" lang="ar" dir="rtl">ض</bdi> vs <bdi class="ar" lang="ar" dir="rtl">د</bdi>: <bdi class="ar" lang="ar" dir="rtl">ضَعۡفٍ</bdi> / <bdi class="ar" lang="ar" dir="rtl">الضَّالِّينَ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">أَحَدٌ</bdi></li>
+            <li class="bg-paper border border-rule rounded-lg px-3 py-1.5"><bdi class="ar" lang="ar" dir="rtl">ظ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">ذ</bdi>: <bdi class="ar" lang="ar" dir="rtl">ظَلَمَ</bdi> / <bdi class="ar" lang="ar" dir="rtl">عَظِيمٌ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">ذَاتَ</bdi></li>
+            <li class="bg-paper border border-rule rounded-lg px-3 py-1.5"><bdi class="ar" lang="ar" dir="rtl">ق</bdi> vs <bdi class="ar" lang="ar" dir="rtl">ك</bdi>: <bdi class="ar" lang="ar" dir="rtl">أَقۡبِلۡ</bdi> / <bdi class="ar" lang="ar" dir="rtl">قُلْ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">كُفُوًا</bdi></li>
+            <li class="bg-paper border border-rule rounded-lg px-3 py-1.5"><bdi class="ar" lang="ar" dir="rtl">خ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">ح</bdi>: <bdi class="ar" lang="ar" dir="rtl">خَلَا</bdi> / <bdi class="ar" lang="ar" dir="rtl">خَلَقَ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">حَاسِدٍ</bdi> <span class="text-sm text-muted">(keep <bdi class="ar text-base" lang="ar" dir="rtl">لَ</bdi> light)</span></li>
+            <li class="bg-paper border border-rule rounded-lg px-3 py-1.5"><bdi class="ar" lang="ar" dir="rtl">غ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">ع</bdi>: <bdi class="ar" lang="ar" dir="rtl">غَلِيظٌ</bdi> / <bdi class="ar" lang="ar" dir="rtl">غَاسِقٍ</bdi> vs <bdi class="ar" lang="ar" dir="rtl">الْعُقَدِ</bdi></li>
           </ul>
           <p class="text-sm sm:text-base">
-            <strong>Group of 7:</strong> <bdi class="ar" lang="ar" dir="rtl">خ ص ض غ ط ق ظ</bdi> (<bdi class="ar" lang="ar" dir="rtl">خُصَّ ضَغْطٍ قِظْ</bdi>) = Always Heavy; rest normally Light. Model each once.
+            <strong>Group of 7:</strong> <bdi class="ar" lang="ar" dir="rtl">خ ص ض غ ط ق ظ</bdi> (<bdi class="ar" lang="ar" dir="rtl">خُصَّ ضَغْطٍ قِظْ</bdi>) = Always Heavy; <strong>the rest of the alphabet</strong> = Light. Model 1 word per letter.
           </p>
         </li>
 
-        <li class="step bg-white border border-rule rounded-xl p-3.5 sm:p-4">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
-            <h2 class="font-bold text-mushafdark">9. Switching Letters</h2>
-            <span class="text-xs font-semibold text-ochre uppercase tracking-wide">Curiosity Gap Solved</span>
+        <li class="step bg-white border border-rule rounded-xl p-4">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
+            <h2 class="min-w-0 font-bold text-lg text-mushafdark">9. Switching Rules (2.a &amp; 2.b)</h2>
+            <span class="shrink-0 whitespace-nowrap text-sm font-semibold text-ochre">Curiosity Gap Solved</span>
           </div>
-          <ul class="list-disc list-inside space-y-1 text-sm sm:text-base">
-            <li><strong>Madd Alif (<bdi class="ar" lang="ar" dir="rtl">ا</bdi>)</strong> mirrors the letter before it: <bdi class="ar" lang="ar" dir="rtl">النَّاسِ</bdi> &amp; <bdi class="ar" lang="ar" dir="rtl">مَالِكِ</bdi> (light) vs <bdi class="ar" lang="ar" dir="rtl">الضَّالِّينَ</bdi> &amp; <bdi class="ar" lang="ar" dir="rtl">غَاسِقٍ</bdi> (heavy).</li>
-            <li><strong>Lam of <bdi class="ar" lang="ar" dir="rtl">اللَّه</bdi>:</strong> Light after kasrah (<bdi class="ar ar-keep" lang="ar" dir="rtl">بِسْمِ اللَّهِ</bdi>, <bdi class="ar ar-keep" lang="ar" dir="rtl">دِينِ اللَّهِ</bdi>); Heavy after fathah/dammah (<bdi class="ar ar-keep" lang="ar" dir="rtl">هُوَ اللَّهُ</bdi>, <bdi class="ar ar-keep" lang="ar" dir="rtl">نَصْرُ اللَّهِ</bdi>). Model back to back. (<bdi class="ar" lang="ar" dir="rtl">ر</bdi> = separate lesson.)</li>
+          <ul class="list-disc list-inside space-y-1.5 text-sm sm:text-base">
+            <li><strong>2.a — Raa (<bdi class="ar" lang="ar" dir="rtl">ر</bdi>):</strong> <strong>Heavy</strong> with fathah/dammah on or before saakin <bdi class="ar" lang="ar" dir="rtl">ر</bdi> (<bdi class="ar" lang="ar" dir="rtl">رَبَّكَ</bdi>, <bdi class="ar" lang="ar" dir="rtl">رُبَمَا</bdi>, <bdi class="ar" lang="ar" dir="rtl">سَقَرُ</bdi>, <bdi class="ar" lang="ar" dir="rtl">تُرۡجَعُ</bdi>, <bdi class="ar" lang="ar" dir="rtl">وَٱلۡعَصۡرِ</bdi>, <bdi class="ar" lang="ar" dir="rtl">خُسۡرٍ</bdi>); <strong>Light</strong> with kasrah on or before saakin <bdi class="ar" lang="ar" dir="rtl">ر</bdi> (<bdi class="ar" lang="ar" dir="rtl">رِيحَ</bdi>, <bdi class="ar" lang="ar" dir="rtl">أَشِرٌ</bdi>, <bdi class="ar" lang="ar" dir="rtl">ذِكۡرٌ</bdi>). Model contrast.</li>
+            <li><strong>2.b — <bdi class="ar ar-keep" lang="ar" dir="rtl">ٱللَّهُ / ٱللَّهُمَّ</bdi>:</strong> <bdi class="ar" lang="ar" dir="rtl">ل</bdi> is normally light, but becomes <strong>Heavy</strong> after fathah/dammah (<bdi class="ar ar-keep" lang="ar" dir="rtl">قَالَ ٱللَّهُ</bdi>, <bdi class="ar ar-keep" lang="ar" dir="rtl">عَبۡدُ ٱللَّهِ</bdi>, <bdi class="ar" lang="ar" dir="rtl">ٱللَّهُمَّ</bdi>) and stays <strong>Light</strong> after kasrah (<bdi class="ar ar-keep" lang="ar" dir="rtl">بِسۡمِ ٱللَّهِ</bdi>, <bdi class="ar" lang="ar" dir="rtl">بِٱللَّهِ</bdi>, <bdi class="ar" lang="ar" dir="rtl">لِلَّهِ</bdi>, <bdi class="ar ar-keep" lang="ar" dir="rtl">قُلِ ٱللَّهُمَّ</bdi>). Model back to back.</li>
           </ul>
         </li>
 
-        <li class="step bg-white border border-rule rounded-xl p-3.5 sm:p-4">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
-            <h2 class="font-bold text-mushafdark">10. Check, Book &amp; Reflection</h2>
-            <span class="text-xs font-semibold text-ochre uppercase tracking-wide">Transfer · Closing</span>
+        <li class="step bg-white border border-rule rounded-xl p-4">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1.5">
+            <h2 class="min-w-0 font-bold text-lg text-mushafdark">10. Check, Book &amp; Reflection</h2>
+            <span class="shrink-0 whitespace-nowrap text-sm font-semibold text-ochre">Transfer · Closing</span>
           </div>
           <ul class="list-disc list-inside space-y-1 text-sm sm:text-base">
-            <li><strong>Unseen transfer (Al-Asr 103:2–3):</strong> <bdi class="ar" lang="ar" dir="rtl">خُسْرٍ</bdi> (<bdi class="ar" lang="ar" dir="rtl">خُ</bdi> heavy, <bdi class="ar" lang="ar" dir="rtl">سْ</bdi> light) and <bdi class="ar" lang="ar" dir="rtl">الصَّالِحَاتِ</bdi> (<bdi class="ar" lang="ar" dir="rtl">صَ</bdi> + <bdi class="ar" lang="ar" dir="rtl">ا</bdi> heavy; <bdi class="ar" lang="ar" dir="rtl">لِ</bdi> + <bdi class="ar" lang="ar" dir="rtl">حَا</bdi> light).</li>
+            <li><strong>Unseen transfer (p. 8):</strong> <bdi class="ar" lang="ar" dir="rtl">مَخۡمَصَةٍ</bdi> (<bdi class="ar" lang="ar" dir="rtl">خۡ</bdi> &amp; <bdi class="ar" lang="ar" dir="rtl">صَ</bdi> heavy, <bdi class="ar" lang="ar" dir="rtl">مَ</bdi> light) · <bdi class="ar" lang="ar" dir="rtl">ٱلۡقَرَارُ</bdi> (heavy <bdi class="ar" lang="ar" dir="rtl">ر</bdi>) vs <bdi class="ar" lang="ar" dir="rtl">فِرۡعَوۡنَ</bdi> (light <bdi class="ar" lang="ar" dir="rtl">ر</bdi>) · <bdi class="ar ar-keep" lang="ar" dir="rtl">قُلِ ٱللَّهُمَّ</bdi> (light <bdi class="ar" lang="ar" dir="rtl">ل</bdi>).</li>
             <li><strong>Progress:</strong> Re-read <bdi class="ar" lang="ar" dir="rtl">اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ</bdi> — <em>"What changed?"</em></li>
-            <li><strong>Book:</strong> Student locates the 7 letters &amp; 2 switching rules in their written Tajweed sheet/book.</li>
+            <li><strong>Book:</strong> Open <em>Tajweed On The Run</em> (pp. 7–8) and point to the 7 heavy letters, the <bdi class="ar" lang="ar" dir="rtl">ر</bdi> tables (2.a), and <bdi class="ar ar-keep" lang="ar" dir="rtl">ٱللَّهُ / ٱللَّهُمَّ</bdi> (2.b).</li>
             <li><strong>Reflection:</strong> <em>"What does giving every Quran letter its full right show about your love for Allah?"</em></li>
           </ul>
         </li>
